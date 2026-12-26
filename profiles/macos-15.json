@@ -1,0 +1,11 @@
+{
+  "source": "public documentation, not measured",
+  "behaviour": {
+    "title_bar_px": null,
+    "double_click_title": "maximize",
+    "drag_left_edge": "left half",
+    "drag_top_edge": "maximize",
+    "super_left": null,
+    "minimize_and_restore": true
+  }
+}
